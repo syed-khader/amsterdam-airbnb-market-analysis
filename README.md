@@ -7,8 +7,7 @@ End-to-end exploratory and investment analysis of 5,700+ active Inside Airbnb li
 ## Dashboards
 
 ### 1. Market & Revenue Analysis
-![Market & Revenue Dashboard](<img width="1300" height="545" alt="image" src="https://github.com/user-attachments/assets/f2faf87f-0534-4979-819e-585aec70eb20" />
-)
+![Market & Revenue Dashboard](<img width="1300" height="545" alt="image" src="https://github.com/user-attachments/assets/f2faf87f-0534-4979-819e-585aec70eb20" />)
 
 ### 2. Exploratory Data Analysis (EDA)
 ![EDA Dashboard](eda_dashboard.png)
