@@ -10,7 +10,7 @@ End-to-end exploratory and investment analysis of 5,700+ active Inside Airbnb li
 ![Market & Revenue Dashboard](https://github.com/syed-khader/amsterdam-airbnb-market-analysis/blob/main/Amsterdam%20Airbnb%20Market%20&%20Revenue%20Analysis.png?raw=true)
 
 ### 2. Exploratory Data Analysis (EDA)
-![EDA Dashboard](eda_dashboard.png)
+![EDA Dashboard](https://github.com/syed-khader/amsterdam-airbnb-market-analysis/blob/main/Amsterdam%20Airbnb%20Listings%20(EDA).png?raw=true)
 
 ## Key Insights
 * **The 2-Bedroom Sweet Spot:** 1-bedroom listings dominate supply (3,513 listings at ~$270/night), while 2-bedroom listings have less than half the competition (1,361 listings) and jump 69% in average nightly rate to $457.20.
